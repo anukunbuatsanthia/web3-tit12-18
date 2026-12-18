@@ -1,0 +1,78 @@
+{
+  "info": {
+    "name": "Student API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "students",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"dad\",\n    \"email\": \"aafafa@adad.com\",\n    \"gender\": \"f\"\n}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": {
+          "raw": "localhost:8000/api/students",
+          "host": ["localhost:8000"],
+          "path": ["api", "students"]
+        }
+      }
+    },
+    {
+      "name": "students/{student}",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"deed\",\n    \"email\": \"emailaafafa@adad.com\",\n    \"gender\": \"fd\"\n}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": {
+          "raw": "localhost:8000/api/students/4",
+          "host": ["localhost:8000"],
+          "path": ["api", "students", "4"]
+        }
+      }
+    },
+    {
+      "name": "students",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "localhost:8000/api/students/3",
+          "host": ["localhost:8000"],
+          "path": ["api", "students", "3"]
+        }
+      }
+    },
+    {
+      "name": "Student API",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:8000/api/students",
+          "host": ["localhost:8000"],
+          "path": ["api", "students"]
+        }
+      }
+    },
+    {
+      "name": "student/{id}",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:8000/api/students/10",
+          "host": ["localhost:8000"],
+          "path": ["api", "students", "10"]
+        }
+      }
+    }
+  ]
+}
